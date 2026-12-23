@@ -28,8 +28,8 @@ POOL, RRF_K = 50, 60
 RER_POOL = int(os.environ.get('JITUI_RER_POOL', '8'))   # measured ~0.25-0.45 s/pair on a 6-vCPU AVX2-only host
 RER_MAXLEN = int(os.environ.get('JITUI_RER_MAXLEN', '192'))
 RER_CHARS = int(os.environ.get('JITUI_RER_CHARS', '180'))
-BOT_IDS = [x for x in os.environ.get('JITUI_BOT_IDS', '3304934049').split(',') if x]
-OTHER_BOTS = [x for x in os.environ.get('JITUI_OTHER_BOTS', '1992892061,842229520').split(',') if x]
+BOT_IDS = [x for x in os.environ.get('JITUI_BOT_IDS', '').split(',') if x]
+OTHER_BOTS = [x for x in os.environ.get('JITUI_OTHER_BOTS', '').split(',') if x]
 TZ = datetime.timezone(datetime.timedelta(hours=8))          # Asia/Shanghai, for dates shown to the note writer / reader
 
 LLMS = [  # primary first
